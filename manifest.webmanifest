@@ -1,0 +1,1 @@
+{"id": "./", "name": "OLYMP KAFFEE Manager", "short_name": "OLYMP KAFFEE", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#191815", "theme_color": "#191815", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
